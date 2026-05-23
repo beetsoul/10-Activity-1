@@ -1,0 +1,10 @@
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\bin\Debug\Activity10.exe.config
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\bin\Debug\Activity10.exe
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\bin\Debug\Activity10.pdb
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.csproj.AssemblyReference.cache
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.Form1.resources
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.Properties.Resources.resources
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.csproj.GenerateResource.cache
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.csproj.CoreCompileInputs.cache
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.exe
+C:\Users\meneses.306151\source\repos\Activity10\Activity10\obj\Debug\Activity10.pdb
